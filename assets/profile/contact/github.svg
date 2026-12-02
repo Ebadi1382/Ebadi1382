@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="66" viewBox="0 0 212 66" role="img" aria-label="GitHub, @Ebadi1382">
+  <defs><linearGradient id="card" x2="1" y2="1"><stop stop-color="#0d2038"/><stop offset="1" stop-color="#061222"/></linearGradient></defs>
+  <rect x=".6" y=".6" width="210.8" height="64.8" rx="9" fill="url(#card)" stroke="#32688a" stroke-width="1.2"/>
+  <g transform="translate(13 20) scale(1.06)" color="#ecf5ff" fill="none" stroke="#ecf5ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.07c-3.09.67-3.74-1.31-3.74-1.31-.51-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.7 1.15 1.7 1.15 1 1.7 2.6 1.21 3.24.93.1-.72.39-1.21.7-1.49-2.47-.28-5.06-1.24-5.06-5.49 0-1.21.43-2.2 1.14-2.98-.11-.28-.49-1.41.11-2.94 0 0 .93-.3 3.05 1.14A10.7 10.7 0 0 1 12 6.27c.95 0 1.89.13 2.78.38 2.12-1.44 3.05-1.14 3.05-1.14.6 1.53.22 2.66.11 2.94.71.78 1.14 1.77 1.14 2.98 0 4.26-2.6 5.2-5.08 5.48.4.35.76 1.02.76 2.06v3.02c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif"><text x="48" y="28" fill="#f3f8ff" font-size="16.5" font-weight="650">GitHub</text><text x="48" y="47" fill="#bed2e5" font-size="13.5">@Ebadi1382</text></g>
+  <path d="M192 14h6v6m0-6-7 7" fill="none" stroke="#7199b8" stroke-linecap="round"/>
+</svg>
