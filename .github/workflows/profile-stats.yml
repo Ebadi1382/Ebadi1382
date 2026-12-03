@@ -19,9 +19,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Render profile cards
         run: python3 .github/scripts/update_profile_stats.py
-      - name: Save updated figures
+      - name: Activate published dashboard images
+        run: python3 .github/scripts/activate_dashboard_images.py
+      - name: Save updated profile
         run: |
-          git add -- assets/profile/stats.svg assets/profile/stats-compact.svg
+          git add -- README.md assets/profile
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

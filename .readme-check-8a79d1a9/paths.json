@@ -1,0 +1,14 @@
+{
+  "snake": "https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/output/snake.svg",
+  "maze_dark": "https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/pacman-output/pacman-contribution-graph-dark.svg",
+  "maze_light": "https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/pacman-output/pacman-contribution-graph.svg",
+  "stats": "https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/stats-output/stats.svg",
+  "trophies": "https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/trophy-output/trophy.svg",
+  "activity": "https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/activity-graph-output/activity-graph.svg",
+  "streak": "https://streak-stats.demolab.com/?user=Ebadi1382&timezone=Asia%2FTehran&mode=daily&theme=dracula&background=0B1726&border=1E4565&stroke=1E4565&ring=FF79C6&fire=38BDF8&currStreakNum=F8FAFC&sideNums=FF79C6&currStreakLabel=38BDF8&sideLabels=F8FAFC&dates=94A3B8&border_radius=10&card_width=467&card_height=195&disable_animations=true",
+  "divider": "https://capsule-render.vercel.app/api?type=waving&color=0:0B1726,55:1E4565,100:00BFFF&height=52&section=header",
+  "visits": "https://visitor-badge.laobi.icu/badge?page_id=Ebadi1382.Ebadi1382&left_text=Profile%20Views&left_color=%23101F32&right_color=%2300749F&format=true",
+  "stats_service": "https://github-readme-stats.vercel.app/api?username=Ebadi1382&show_icons=true&include_all_commits=true&theme=dracula&bg_color=0B1726&title_color=FF79C6&text_color=F8FAFC&icon_color=38BDF8&border_color=1E4565&border_radius=10&card_width=467",
+  "trophy_service": "https://github-profile-trophy.vercel.app/?username=Ebadi1382&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8",
+  "activity_service": "https://github-readme-activity-graph.vercel.app/graph?username=Ebadi1382&bg_color=0B1726&color=94A3B8&line=00BFFF&point=38BDF8&area=true&area_color=147398&radius=16&hide_border=false&hide_title=true"
+}
