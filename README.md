@@ -1,3 +1,5 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=9A1CFF&random=false&width=435&lines=Hello+Im+Alireza+Ebadi%F0%9F%99%8C%F0%9F%98%81;I'm+Full-Stack+Software+Engineer+%F0%9F%98%89;My+communication+channels+are+down)](https://git.io/typing-svg)
+
 <p>
 <picture>
   <source media="(max-width: 700px)" srcset="assets/profile/hero-compact.svg">
@@ -85,11 +87,12 @@
   <a href="http://alireza-ebadi.ir"><img src="assets/profile/contact/portfolio.svg" width="162" alt="Portfolio · alireza-ebadi.ir"></a>
 </p>
 
-<p align="center">
-  <a href="https://t.me/AlirezaEbadi_dev">Telegram</a> ·
-  <a href="https://www.instagram.com/__alirezaebadi__/">Instagram</a> ·
-  <a href="https://stackoverflow.com/users/23183977/alireza-ebadi">Stack Overflow</a> ·
-  Discord <code>alirezaebadi</code>
-</p>
+### ✍🏻 Random Dev Quote
+
+<div align="center">
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+</div>
 
 <img src="assets/profile/footer.svg" width="100%" alt="">
