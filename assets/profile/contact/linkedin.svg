@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="66" viewBox="0 0 212 66" role="img" aria-label="LinkedIn, /in/alireza-ebadi-dev">
+  <defs><linearGradient id="card" x2="1" y2="1"><stop stop-color="#0d2038"/><stop offset="1" stop-color="#061222"/></linearGradient></defs>
+  <rect x=".6" y=".6" width="210.8" height="64.8" rx="9" fill="url(#card)" stroke="#32688a" stroke-width="1.2"/>
+  <g transform="translate(13 20) scale(1.06)" color="#2fa9ff" fill="none" stroke="#2fa9ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h4v14H2zm2-6a2.1 2.1 0 1 1 0 4.2A2.1 2.1 0 0 1 4 2ZM9 8h4v2c.9-1.5 2.3-2.4 4.2-2.4 3.7 0 4.8 2.4 4.8 6.2V22h-4v-7.3c0-2-.2-3.6-2.4-3.6-2.3 0-2.6 1.8-2.6 3.6V22H9Z" fill="currentColor" stroke="none"/></g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif"><text x="48" y="28" fill="#f3f8ff" font-size="16.5" font-weight="650">LinkedIn</text><text x="48" y="47" fill="#bed2e5" font-size="13.5">/in/alireza-ebadi-dev</text></g>
+  <path d="M192 14h6v6m0-6-7 7" fill="none" stroke="#7199b8" stroke-linecap="round"/>
+</svg>

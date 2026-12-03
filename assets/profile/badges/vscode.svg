@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="20" viewBox="0 0 68 20" role="img" aria-label="VS Code">
+  <rect width="68" height="20" rx="3" fill="#0d2137"/>
+  <path d="m3.3 7 2-1.6 3.9 2.9 4.9-4.8 3.4 1.4v10.3l-3.4 1.5-4.9-4.8-3.9 2.9-2-1.5 3.6-3.2Zm10.8-.2-3.1 3.3 3.1 3.2ZM5.4 7.3v5.5l2.4-2.7Z" fill="#52b9ff"/>
+  <text x="21" y="14" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11" fill="#fff">VS Code</text>
+</svg>
