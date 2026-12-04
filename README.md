@@ -22,9 +22,9 @@
 ## <img src="assets/profile/icons/maze.svg" width="25" height="25" alt=""> GitHub Pac-Man Contribution Maze
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/initial/maze-dark.svg" data-workflow-src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/pacman-output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile/initial/maze-light.svg" data-workflow-src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/pacman-output/pacman-contribution-graph.svg">
-  <img src="assets/profile/initial/maze-light.svg" data-workflow-src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/pacman-output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man navigating Alireza Ebadi’s GitHub contribution calendar">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/pacman-output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/pacman-output/pacman-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/pacman-output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man navigating Alireza Ebadi’s GitHub contribution calendar">
 </picture>
 
 <p align="center">
@@ -35,8 +35,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 700px)" width="467" srcset="https://github-stats-extended.vercel.app/api?username=Ebadi1382&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dracula&amp;bg_color=0B1726&amp;title_color=FF79C6&amp;text_color=F8FAFC&amp;icon_color=38BDF8&amp;border_color=1E4565&amp;border_radius=10&amp;card_width=467&amp;disable_animations=true" data-workflow-src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/stats-output/stats.svg">
-    <img width="48%" src="https://github-stats-extended.vercel.app/api?username=Ebadi1382&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dracula&amp;bg_color=0B1726&amp;title_color=FF79C6&amp;text_color=F8FAFC&amp;icon_color=38BDF8&amp;border_color=1E4565&amp;border_radius=10&amp;card_width=467&amp;disable_animations=true" data-workflow-src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/stats-output/stats.svg" alt="Alireza Ebadi’s GitHub statistics, including stars, commits, pull requests, and issues">
+    <source media="(max-width: 700px)" width="467" srcset="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/stats-output/stats.svg">
+    <img width="48%" src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/stats-output/stats.svg" alt="Alireza Ebadi’s GitHub statistics, including stars, commits, pull requests, and issues">
   </picture>
   <picture>
     <source media="(max-width: 700px)" width="467" srcset="https://streak-stats.demolab.com/?user=Ebadi1382&amp;timezone=Asia%2FTehran&amp;mode=daily&amp;theme=dracula&amp;background=0B1726&amp;border=1E4565&amp;stroke=1E4565&amp;ring=FF79C6&amp;fire=38BDF8&amp;currStreakNum=F8FAFC&amp;sideNums=FF79C6&amp;currStreakLabel=38BDF8&amp;sideLabels=F8FAFC&amp;dates=94A3B8&amp;border_radius=10&amp;card_width=467&amp;card_height=195&amp;disable_animations=true">
@@ -45,13 +45,13 @@
 </p>
 
 <p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Ebadi1382&amp;theme=dracula&amp;column=-1&amp;row=1&amp;margin-w=8&amp;margin-h=8" data-workflow-src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/trophy-output/trophy.svg" width="100%" alt="GitHub trophies earned by Ebadi1382">
+  <img src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/trophy-output/trophy.svg" width="100%" alt="GitHub trophies earned by Ebadi1382">
 </p>
 
 ## <img src="assets/profile/icons/activity.svg" width="25" height="25" alt=""> Contribution Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ebadi1382&amp;bg_color=0B1726&amp;color=94A3B8&amp;line=00BFFF&amp;point=38BDF8&amp;area=true&amp;area_color=147398&amp;radius=16&amp;hide_border=false&amp;hide_title=true&amp;height=240&amp;border_color=1E4565" data-workflow-src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/activity-graph-output/activity-graph.svg" width="100%" alt="Alireza Ebadi’s daily GitHub contributions over the past month">
+  <img src="https://raw.githubusercontent.com/Ebadi1382/Ebadi1382/activity-graph-output/activity-graph.svg" width="100%" alt="Alireza Ebadi’s daily GitHub contributions over the past month">
 </p>
 
 <p align="center">
