@@ -1,14 +1,17 @@
 name: Update Activity Graph
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule:
+    - cron: "17 */12 * * *"
 
   workflow_dispatch:
 
   push:
     branches:
       - main
+
+concurrency:
+  group: publish-activity-graph-output
 
 jobs:
   build:
@@ -17,10 +20,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Generate activity graph
-        uses: maurodesouza/github-readme-activity-graph-action@v1
+        uses: maurodesouza/github-readme-activity-graph-action@41685776c5425f878e6e8a927c60307a7841450b # v1.1.1
         with:
           username: ${{ github.repository_owner }}
           options: radius=16&theme=react&area=true&hide_title=true&height=240&bg_color=0B1726&color=94A3B8&line=00BFFF&point=38BDF8&area_color=147398&border_color=1E4565
@@ -28,7 +33,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push activity-graph.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
           target_branch: activity-graph-output
           build_dir: dist

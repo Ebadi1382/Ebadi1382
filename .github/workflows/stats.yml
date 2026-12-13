@@ -1,14 +1,17 @@
 name: Generate stats card
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule:
+    - cron: "17 */12 * * *"
 
   workflow_dispatch:
 
   push:
     branches:
-    - main
+      - main
+
+concurrency:
+  group: publish-stats-output
 
 jobs:
   generate:
@@ -19,16 +22,16 @@ jobs:
 
     steps:
       - name: generate stats.svg
-        uses: stats-organization/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
           options: username=${{ github.repository_owner }}&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=true&theme=dracula&locale=en&hide_border=false&bg_color=0B1726&title_color=FF79C6&text_color=F8FAFC&icon_color=38BDF8&border_color=1E4565&border_radius=10&card_width=467
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-
+          fail_on_error: true
 
       - name: push stats.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
           target_branch: stats-output
           build_dir: dist

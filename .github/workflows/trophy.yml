@@ -1,14 +1,17 @@
 name: Generate trophy card
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule:
+    - cron: "17 */12 * * *"
 
   workflow_dispatch:
 
   push:
     branches:
-    - main
+      - main
+
+concurrency:
+  group: publish-trophy-output
 
 jobs:
   generate:
@@ -18,21 +21,30 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: generate trophy.svg
-        uses: Erik-Donath/github-profile-trophy@feature/generate-svg
+      - name: Check out the trophy renderer
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          username: ${{ github.repository_owner }}
-          file: dist/trophy.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          theme: dracula
-          max-rows: 1
-          margin-width: 8
-          margin-height: 8
-          no-background: false
-          no-frame: false
+          repository: Erik-Donath/github-profile-trophy
+          ref: eb0893b31de06841663555d10aa43eb7cf27952f # feature/generate-svg
+          path: trophy-renderer
+          persist-credentials: false
+
+      - uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2.0.5
+        with:
+          deno-version: v2.9.9
+
+      - name: Generate trophy.svg
+        env:
+          GITHUB_TOKEN1: ${{ github.token }}
+        run: |
+          deno run --no-lock --no-prompt --allow-import=deno.land,cdn.deno.land \
+            --allow-net=api.github.com --allow-read=.env,.env.defaults --allow-write=dist \
+            --allow-env=GITHUB_TOKEN1,GITHUB_TOKEN2,GITHUB_API,ENV_TYPE,ENABLE_REDIS \
+            trophy-renderer/render_svg.ts "$GITHUB_REPOSITORY_OWNER" \
+            --file dist/trophy.svg --theme dracula --rows 1 --margin-width 8 --margin-height 8
 
       - name: push trophy.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
           target_branch: trophy-output
           build_dir: dist

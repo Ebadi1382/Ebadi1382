@@ -14,8 +14,10 @@ ICONS = {
 }
 
 
-def get_json(url):
+def get_json(url, *, token=None):
     request = Request(url, headers={"User-Agent": "GitHub-profile-README"})
+    if token:
+        request.add_unredirected_header("Authorization", f"Bearer {token}")
     with urlopen(request, timeout=30) as response:
         return json.load(response)
 
@@ -57,7 +59,10 @@ def main():
     owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "Ebadi1382")
     params = urlencode({"user": owner, "type": "json", "timezone": "Asia/Tehran"})
     stats = get_json(f"https://streak-stats.demolab.com/?{params}")
-    profile = get_json(f"https://api.github.com/users/{quote(owner, safe='')}")
+    profile = get_json(
+        f"https://api.github.com/users/{quote(owner, safe='')}",
+        token=os.environ.get("GH_TOKEN"),
+    )
     cards = [
         ("Total contributions", count(stats["totalContributions"]), "#299dff"),
         ("Current streak", count(stats["currentStreak"]["length"]), "#ba93ff"),
